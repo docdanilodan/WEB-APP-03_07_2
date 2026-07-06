@@ -1,0 +1,8 @@
+streamlit
+pandas
+python-dotenv
+reportlab
+pypdf
+Pillow
+pytesseract
+openai

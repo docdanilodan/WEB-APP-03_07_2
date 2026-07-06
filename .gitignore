@@ -1,0 +1,6 @@
+.env
+.streamlit/secrets.toml
+financeplus_data/
+*.db
+__pycache__/
+*.pyc
